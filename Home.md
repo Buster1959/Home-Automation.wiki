@@ -15,3 +15,24 @@ The Alarm system has the following components:
 * Fortrezz [SSA Indoor Strobe Alarm](http://www.fortrezz.com/siren-alarms) 
 
 # Heating System
+This is probably the biggest challenge.
+Requirements:
+* Each room independently controlled - MultiZoned
+* Ability to Set heating by time of day
+1. Day
+2. Evening
+3. Night
+4. Morning
+* Ability for anyone to change the local temperature setpoint, but this is overwritten by main program at the next interval
+* Multiple modes - Home, Away, Vacation
+* Ability to mark a room unoccupied 
+
+My current heating system has the following components:
+* HC2 with heating panel
+* Thermostatic Radiator Valves = Danfoss LC-13 (Tried Stella but Fibaro would not talk to them)
+* Boiler Controller = Secure SSR303
+* Lounge Thermostat = Secure SRT321
+* Other rooms = Aeon MultiSensor 6
+* Virtual Thermostat PID
+
+ 
