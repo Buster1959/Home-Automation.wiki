@@ -43,3 +43,5 @@ Turn on the bathroom fan with the light and off at the same time unless the humi
 ## Components:
 * AEON Multisensor 6
 * Fibaro Dual Relay
+
+### [Code](https://github.com/Buster1959/Home-Automation/blob/master/bathroomLight%20and%20Fan.lua) 
