@@ -35,7 +35,11 @@ My current heating system has the following components:
 * Other rooms = Aeon MultiSensor 6
 * Virtual Thermostat PID
 
-#Bathroom light & Fan
+#Bathroom Light & Fan
 ## Objective  
 Turn on the bathroom light when motion is detected and off if no motion is detected for 120s or more.
 Turn on the bathroom fan with the light and off at the same time unless the humidity in the bathroom is greater than 5% above what is was before the fan was triggered on. My bathroom has no window so this is to keep the fan on until it falls to less than 5% of starting humidity. 
+
+## Components:
+* AEON Multisensor 6
+* Fibaro Dual Relay
