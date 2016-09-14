@@ -14,7 +14,7 @@ The Alarm system has the following components:
 * Zapato RFID Keypad and fobs
 * Fortrezz [SSA Indoor Strobe Alarm](http://www.fortrezz.com/siren-alarms) 
 
-[Code](https://github.com/Buster1959/Home-Automation/blob/master/keypad%20door%20entry%20alarm.lua)
+### [Code](https://github.com/Buster1959/Home-Automation/blob/master/keypad%20door%20entry%20alarm.lua)
 # Heating System
 This is probably the biggest challenge.
 Requirements:
